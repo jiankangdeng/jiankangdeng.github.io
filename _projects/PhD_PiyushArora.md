@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Piyush Arora
-description: MLLM
+description: Multimodal AI
 img: assets/img/team/PiyushArora.jpg
-redirect: https://scholar.google.com/citations?user=ZEF8P2QAAAAJ&hl=en
+redirect: https://piyusharora1010.github.io/CV/
 importance: Piyush
 category: PhDs
 ---

@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Haosen Yang
-description: Spatial Intelligence
+description: Spatial AI
 img: assets/img/team/HaosenYang.jpg
-redirect: https://scholar.google.com/citations?user=H8uoAdMAAAAJ
+redirect: https://happy-hsy.github.io/
 importance: Haosen
 category: Visitors
 ---

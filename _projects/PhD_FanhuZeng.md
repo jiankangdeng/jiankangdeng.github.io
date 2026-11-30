@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Fanhu Zeng
-description: MLLM (Lee Family Scholarship)
+description: Multimodal AI (Lee Family Scholarship)
 img: assets/img/team/FanhuZeng.jpg
-redirect: https://scholar.google.com/citations?user=YSp1cH0AAAAJ&hl=en
+redirect: https://www.alphaxiv.org/@fanhu-zeng
 importance: Fanhu
 category: PhDs
 ---

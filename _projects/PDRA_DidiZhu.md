@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Didi Zhu
-description: Multimodal Reasoning
+description: Multimodal AI
 img: assets/img/team/DidiZhu.jpg
-redirect: https://scholar.google.com/citations?user=gthqIqIAAAAJ
-importance: 2
+redirect: https://didizhu-judy.github.io/
+importance: Didi
 category: PDRAs
 ---

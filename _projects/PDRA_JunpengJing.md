@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Junpeng Jing
-description: Stereo Matching
+description: Spatial AI
 img: assets/img/team/JunpengJing.jpg
-redirect: https://scholar.google.com.hk/citations?user=OefyYf0AAAAJ
-importance: 4
+redirect: https://tomtomtommi.github.io/
+importance: Junpeng
 category: PDRAs
 ---

@@ -3,7 +3,7 @@ layout: page
 title: Chrysa Pratikaki
 description: 3D Human-Scene Interaction 
 img: assets/img/team/ChrysaPratikaki.jpg
-redirect: https://scholar.google.com/citations?user=CaKafCMAAAAJ
+redirect: https://cpratikaki.github.io/
 importance: Chrysa
 category: PhDs
 ---

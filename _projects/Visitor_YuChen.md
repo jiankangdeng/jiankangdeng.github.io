@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Yu Chen
-description: 3D Vision
+description: Spatial AI
 img: assets/img/team/YuChen.jpg
-redirect: https://scholar.google.com.sg/citations?user=eY18dlMAAAAJ
+redirect: https://aibluefisher.github.io/
 importance: Yu
 category: Visitors
 ---

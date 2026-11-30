@@ -3,7 +3,7 @@ layout: page
 title: Ronglai Zuo
 description: Sign Language 
 img: assets/img/team/RonglaiZuo.jpg
-redirect: https://scholar.google.com/citations?user=vyCvXx8AAAAJ
-importance: 6
+redirect: https://2000zrl.github.io/
+importance: Ronglai
 category: PDRAs
 ---

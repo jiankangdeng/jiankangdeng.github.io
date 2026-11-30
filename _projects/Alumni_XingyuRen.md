@@ -3,7 +3,7 @@ layout: page
 title: Xingyu Ren
 description: Face Modelling and Generation (PhD->Founder of ExcitAI) 
 img: assets/img/team/XingyuRen.jpg
-redirect: https://scholar.google.com/citations?user=7uQyz0AAAAAJ&hl=en
+redirect: https://xingyuren.github.io/
 importance: 2
 category: Alumni
 ---

@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Yunqi Miao
-description: Visual Generation 
+description: Generative AI
 img: assets/img/team/YunqiMiao.jpg
-redirect: https://scholar.google.co.uk/citations?user=RJakU14AAAAJ
+redirect: https://yoqim.github.io/
 importance: Yunqi
 category: Visitors
 ---

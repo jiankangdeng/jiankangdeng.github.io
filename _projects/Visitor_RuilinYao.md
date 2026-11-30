@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Ruilin Yao
-description: Multimodal Foundation Models
+description: Multimodal AI
 img: assets/img/team/RuilinYao.jpg
 redirect: https://mr-bigworth.github.io/
 importance: Ruilin

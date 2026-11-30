@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Zhelun Shen
-description: 3D Vision
+description: Spatial AI
 img: assets/img/team/ZhelunShen.jpg
-redirect: https://scholar.google.com/citations?user=pfzhh0IAAAAJ
+redirect: https://gallenszl.github.io/
 importance: Zhelun
 category: PhDs
 ---

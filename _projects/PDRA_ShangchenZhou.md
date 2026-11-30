@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Shangchen Zhou
-description: Multimodal Generation & Editing 
+description: Generative AI 
 img: assets/img/team/ShangchenZhou.jpg
-redirect: https://scholar.google.com/citations?user=suaDwBQAAAAJ
-importance: 7
+redirect: https://shangchenzhou.com/
+importance: Shangchen
 category: PDRAs
 ---
