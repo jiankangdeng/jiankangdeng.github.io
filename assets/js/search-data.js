@@ -122,12 +122,12 @@ ninja.data = [{
               window.location.href = "/projects/Alumni_QingpingZheng/";
             },},{id: "projects-rolandos-alexandros-potamias",
           title: 'Rolandos Alexandros Potamias',
-          description: "3D Hand Modelling (Postdoc-&gt;Assist. Prof. at Imperial)",
+          description: "3D Hand Modelling (Researcher-&gt;Assist. Prof. at Imperial)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Alumni_RolandosAlexandrosPotamias/";
             },},{id: "projects-shuyuan-zhang",
           title: 'Shuyuan Zhang',
-          description: "3D Shape Program Synthesis (MSc-&gt;PhD at UoE)",
+          description: "3D as Code (MSc-&gt;PhD at UoE)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Alumni_ShuyuanZhang/";
             },},{id: "projects-xingyu-ren",
@@ -167,7 +167,7 @@ ninja.data = [{
               window.location.href = "/projects/Hardwares_OAK4D/";
             },},{id: "projects-didi-zhu",
           title: 'Didi Zhu',
-          description: "Multimodal Reasoning",
+          description: "Multimodal AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PDRA_DidiZhu/";
             },},{id: "projects-fei-ni",
@@ -177,7 +177,7 @@ ninja.data = [{
               window.location.href = "/projects/PDRA_FeiNi/";
             },},{id: "projects-junpeng-jing",
           title: 'Junpeng Jing',
-          description: "Stereo Matching",
+          description: "Spatial AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PDRA_JunpengJing/";
             },},{id: "projects-ronglai-zuo",
@@ -187,7 +187,7 @@ ninja.data = [{
               window.location.href = "/projects/PDRA_RonglaiZuo/";
             },},{id: "projects-shangchen-zhou",
           title: 'Shangchen Zhou',
-          description: "Multimodal Generation &amp; Editing",
+          description: "Generative AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PDRA_ShangchenZhou/";
             },},{id: "projects-zerui-chen",
@@ -202,12 +202,12 @@ ninja.data = [{
               window.location.href = "/projects/PhD_ChrysaPratikaki/";
             },},{id: "projects-fanhu-zeng",
           title: 'Fanhu Zeng',
-          description: "MLLM (Lee Family Scholarship)",
+          description: "Multimodal AI (Lee Family Scholarship)",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PhD_FanhuZeng/";
             },},{id: "projects-piyush-arora",
           title: 'Piyush Arora',
-          description: "MLLM",
+          description: "Multimodal AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PhD_PiyushArora/";
             },},{id: "projects-yanzuo-lu",
@@ -222,9 +222,14 @@ ninja.data = [{
               window.location.href = "/projects/PhD_YuraChoi/";
             },},{id: "projects-zhelun-shen",
           title: 'Zhelun Shen',
-          description: "3D Vision",
+          description: "Spatial AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/PhD_ZhelunShen/";
+            },},{id: "projects-chengyi-cai",
+          title: 'Chengyi Cai',
+          description: "Multimodal AI",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/Visitor_ChengyiCai/";
             },},{id: "projects-evangelos-ververas",
           title: 'Evangelos Ververas',
           description: "3D Scene Understanding",
@@ -232,22 +237,22 @@ ninja.data = [{
               window.location.href = "/projects/Visitor_EvangelosVerveras/";
             },},{id: "projects-haosen-yang",
           title: 'Haosen Yang',
-          description: "Spatial Intelligence",
+          description: "Spatial AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Visitor_HaosenYang/";
             },},{id: "projects-ruilin-yao",
           title: 'Ruilin Yao',
-          description: "Multimodal Foundation Models",
+          description: "Multimodal AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Visitor_RuilinYao/";
             },},{id: "projects-yu-chen",
           title: 'Yu Chen',
-          description: "3D Vision",
+          description: "Spatial AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Visitor_YuChen/";
             },},{id: "projects-yunqi-miao",
           title: 'Yunqi Miao',
-          description: "Visual Generation",
+          description: "Generative AI",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Visitor_YunqiMiao/";
             },},{id: "projects-zhiyuan-wu",
