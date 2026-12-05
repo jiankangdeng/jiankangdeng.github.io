@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-team",
           title: "Team",
-          description: "Mobile Vision Perception (MVP) Lab",
+          description: "Multimodal, Virtual &amp; Physical Intelligence (MVP) Lab -- from multimodal perception and virtual world modeling, to physical interaction",
           section: "Navigation",
           handler: () => {
             window.location.href = "/team/";
