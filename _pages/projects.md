@@ -2,7 +2,7 @@
 layout: page
 title: Team
 permalink: /team/
-description: Mobile Vision Perception (MVP) Lab
+description: Multimodal, Virtual & Physical Intelligence (MVP) Lab -- from multimodal perception and virtual world modeling, to physical interaction
 nav: true
 nav_order: 2
 display_categories: [PhDs, PDRAs, Visitors, Administrative Staff, Hardwares, Alumni]
